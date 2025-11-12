@@ -1,0 +1,57 @@
+/* Estilos personalizados para a landing page do App Inova */
+
+/* Ajuste de padding para compensar a navbar fixa */
+body {
+    padding-top: 76px;
+}
+
+/* Estilo para a seção Hero */
+section:first-of-type {
+    background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+}
+
+/* Estilo para os cards de funcionalidades */
+.card {
+    transition: transform 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+/* Estilo para os botões de plano */
+.btn {
+    transition: all 0.3s ease;
+}
+
+/* Ajustes de espaçamento para mobile */
+@media (max-width: 768px) {
+    body {
+        padding-top: 66px;
+    }
+    
+    .display-4 {
+        font-size: 2.5rem;
+    }
+    
+    .btn-lg {
+        font-size: 1rem;
+        padding: 0.75rem 1.5rem;
+    }
+}
+
+/* Melhorias na legibilidade */
+.lead {
+    line-height: 1.6;
+}
+
+/* Estilo para o accordion FAQ */
+.accordion-button:not(.collapsed) {
+    background-color: #e9ecef;
+    color: #495057;
+}
+
+.accordion-button:focus {
+    box-shadow: none;
+    border-color: rgba(0,0,0,.125);
+}
